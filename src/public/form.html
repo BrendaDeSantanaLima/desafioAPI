@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Usuários</title>
+</head>
+<body>
+    <h2>Criar Usuário</h2>
+    <form action="/cadastrar" method="POST">
+        <input type="text" name="nome" placeholder="Digite o seu Nome..."><br><br>
+        <input type="text" name="email" placeholder="Digite o seu E-mail..."><br><br>
+        <input type="text" name="senha" placeholder="Digite a sua senha..."><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <h2>Listar todos os Usuários</h2>
+    <form action="/listar" method="GET">
+        <button type="submit">Listar</button>
+    </form>
+
+    <h2>Buscar Usuário por ID</h2>
+    <form action="/usuario/:id_usuario" method="GET">
+        <input type="text" name="id_usuario" placeholder="Digite o ID do usuário"><br><br>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <h2>Atualizar Usuário</h2>
+    <form>
+        <input type="number" id="id_usuario_atualizar" placeholder="Digite o ID do usuário"><br><br>
+        <input type="text" id="nome" placeholder="Digite o Novo Nome..."><br><br>
+        <input type="text" id="email" placeholder="Digite o Novo E-mail..."><br><br>
+        <input type="text" id="senha" placeholder="Digite a Nova senha..."><br><br>
+        <button type="button" onclick="atualizar()">Atualizar</button>
+    </form>
+
+    <h2>Deletar Usuário</h2>
+    <form>
+        <input type="number" id="id_usuario_deletar" placeholder="Digite o ID do usuário"><br><br>
+        <button type="button" onclick="deletar()">Deletar</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
