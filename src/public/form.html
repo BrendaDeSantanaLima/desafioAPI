@@ -3,9 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
     <title>Cadastro Usuários</title>
 </head>
 <body>
+    <div class="container">
+    <h1>CRUD</h1>
     <h2>Criar Usuário</h2>
     <form action="/cadastrar" method="POST">
         <input type="text" name="nome" placeholder="Digite o seu Nome..."><br><br>
@@ -21,7 +24,7 @@
 
     <h2>Buscar Usuário por ID</h2>
     <form action="/usuario/:id_usuario" method="GET">
-        <input type="text" name="id_usuario" placeholder="Digite o ID do usuário"><br><br>
+        <input type="number" name="id_usuario" placeholder="Digite o ID do usuário"><br><br>
         <button type="submit">Buscar</button>
     </form>
 
@@ -39,7 +42,7 @@
         <input type="number" id="id_usuario_deletar" placeholder="Digite o ID do usuário"><br><br>
         <button type="button" onclick="deletar()">Deletar</button>
     </form>
-
+</div>
     <script src="script.js"></script>
 </body>
 </html>
